@@ -1,0 +1,12 @@
+Para o desenvolvimento deste trabalho foram utilizadas as seguintes bibliotecas externas:
+
+streamlit
+pandas
+plotly
+matplotlib
+wordcloud
+spacy
+scikit-learn
+seaborn
+numpy
+pycountry
